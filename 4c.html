@@ -1,0 +1,42 @@
+import React, { useState } from 'react';
+
+function App() {
+
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [show, setShow] = useState(false);
+
+  return (
+    <div>
+      <h2>Student Form</h2>
+
+      Name:
+      <input
+        value={name}
+        onChange={(e) => setName(e.target.value)}
+      />
+      <br /><br />
+
+      Email:
+      <input
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
+      />
+      <br /><br />
+
+      <button onClick={() => setShow(true)}>
+        Submit
+      </button>
+
+      {show && (
+        <div>
+          <h3>Output</h3>
+          {name} - {email}
+        </div>
+      )}
+
+    </div>
+  );
+}
+
+export default App;

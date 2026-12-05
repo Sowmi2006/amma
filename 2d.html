@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>MITS Website</title>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<h1>MITS Website</h1>
+
+<h2>Tabs</h2>
+
+<button id="a">About Us</button>
+<button id="c">Contact Us</button>
+
+<div id="about">
+<p>MITS is an engineering college.</p>
+</div>
+
+<div id="contact">
+<p>Email: info@mits.ac.in</p>
+</div>
+
+<hr>
+
+<h2>Modal Popup</h2>
+
+<button id="open">Open Modal</button>
+
+<div id="modal">
+<h3>Welcome to MITS!</h3>
+
+<button id="close">Close</button>
+</div>
+
+<hr>
+
+<h2>Slider</h2>
+
+<input type="range" id="slider" min="0" max="100" value="50">
+
+<p>Value: <span id="value">50</span></p>
+
+<script>
+
+$(document).ready(function(){
+
+$("#a").click(function(){
+$("#about").show();
+$("#contact").hide();
+});
+
+$("#c").click(function(){
+$("#contact").show();
+$("#about").hide();
+});
+
+$("#open").click(function(){
+$("#modal").show();
+});
+
+$("#close").click(function(){
+$("#modal").hide();
+});
+
+$("#slider").on("input",function(){
+$("#value").text($(this).val());
+});
+
+});
+
+</script>
+
+</body>
+</html>

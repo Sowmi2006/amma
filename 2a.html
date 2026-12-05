@@ -1,0 +1,27 @@
+/ Get student details
+let name = prompt("Enter Name:");
+let age = prompt("Enter Age:");
+let marks = Number(prompt("Enter Marks (out of 100):"));
+
+// Function
+function result() {
+    if (marks >= 40)
+        return "PASS";
+    else
+        return "FAIL";
+}
+
+// Object
+let student = {
+    name: name,
+    age: age,
+    marks: marks,
+    result: result()
+};
+
+// Display output
+console.log("Student Result");
+console.log("Name:", student.name);
+console.log("Age:", student.age);
+console.log("Marks:", student.marks);
+console.log("Result:", student.result);

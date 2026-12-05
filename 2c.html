@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    </head>
+    <body>
+        <h1>gdjghla</h1>
+        <input type="text" id="name" placeholder="enter name">
+        <input type="email" id="email" placeholder="enter email">
+        <br><br>
+        <button id="btn">submit</button>
+        <p id="result"></p>
+        <script>
+            $("#btn").click(function(){
+                var name=$("#name").val();
+                var email=$("#email").val();
+                if(name==""||email==""){
+                    $("#result").html("ehgjhk");
+                }
+                else{
+                    $("#result").html("name:"+name+
+                        "<br>email:"+email+
+                        "<br>submitted sucessfully"
+                    );
+                }
+            });
+        </script>
+    </body>
+</html>
